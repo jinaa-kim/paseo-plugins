@@ -1,0 +1,7 @@
+# Plugins kept in their own (private) repositories
+beautiful-chat/
+visual-reports/
+
+node_modules/
+.omc/
+.DS_Store
